@@ -6,13 +6,6 @@ I'm a senior undergraduate in **Microbiology & Parasitology** at [UNMSM](https:/
 
 ---
 
-## 🔬 What I work on
-
-My projects span health, environment, and biotech, but they all share one goal: 
-**leveraging computational tools to solve real biological problems.**
-
----
-
 ## 🛠️ Tech Stack
 
 **Languages & Environments**  
@@ -44,7 +37,7 @@ PCR • qPCR • Western Blot • Bacterial Transformation • Electroporation �
 
 ## 🌍 Community & Teaching
 
-- **Volunteer** at [ISCB Student Council — RSG Peru](https://www.iscb.org/iscb-student-council)
+- **Volunteer** at [ISCB Student Council — RSG Peru] and [ASM Student Chapter — UNMSM]
 - **Instructor** of Molecular Docking & Bioinformatics workshops for undergrad students
 - **Teaching Assistant** in Molecular Microbiology, Microbial Genetics & General Microbiology at UNMSM
 
