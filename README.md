@@ -31,7 +31,7 @@ I'm a senior undergraduate in **Microbiology & Parasitology** at [UNMSM](https:/
 ![Phylogenetics](https://img.shields.io/badge/Phylogenetics-MEGA%20%2F%20MMseqs2-lightgrey?style=flat-square)
 
 **Wet Lab**  
-PCR • qPCR • Western Blot • Bacterial Transformation • Electroporation • Microbial Culture • GMP • GLP
+PCR • qPCR • Western Blot • Bacterial Transformation • Electroforesis • Microbial Culture • GMP • GLP
 
 ---
 
