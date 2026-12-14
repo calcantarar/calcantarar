@@ -2,7 +2,7 @@
 
 ### Microbiology student | Computational Biology | Biotechnology enthusiast
 
-I'm a senior undergraduate in **Microbiology & Parasitology** at [UNMSM](https://www.unmsm.edu.pe/) (Lima, Peru), building a hybrid profile between the **wet lab** and the **terminal**. My work sits at the intersection of **computational protein design**, **microbial genomics**, **molecular biology**, and **biotechnology** using code to understand and study biological systems.
+I'm a senior undergraduate in **Microbiology & Parasitology** at [UNMSM](https://www.unmsm.edu.pe/) (Lima, Peru), building a hybrid profile between the **wet lab** and the **terminal**. My work sits at the intersection of **computational protein design**, **molecular biology**, and **biotechnology** using code to understand and study biological systems.
 
 ---
 
@@ -31,7 +31,7 @@ I'm a senior undergraduate in **Microbiology & Parasitology** at [UNMSM](https:/
 ![Phylogenetics](https://img.shields.io/badge/Phylogenetics-MEGA%20%2F%20MMseqs2-lightgrey?style=flat-square)
 
 **Wet Lab**  
-PCR • qPCR • Western Blot • Bacterial Transformation • Electroforesis • Microbial Culture • GMP • GLP
+PCR • qPCR • Western Blot • Bacterial Transformation • Electrophoresis • Microbial Culture • GMP • GLP
 
 ---
 
